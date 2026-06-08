@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979339144751",
+    "project_id": "labmate-6516e",
+    "storage_bucket": "labmate-6516e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979339144751:android:c062774666da918ac6a0da",
+        "android_client_info": {
+          "package_name": "com.example.labmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUZAnkC4P2a7rC87cV1MkPsLyMH0QvCSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

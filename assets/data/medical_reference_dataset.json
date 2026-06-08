@@ -1,0 +1,760 @@
+{
+  "medical_tests": [
+    {
+      "id": "cbc",
+      "name": "Complete Blood Count",
+      "shortName": "CBC",
+      "category": "Hematology",
+      "sampleType": "Blood",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "unit": "panel",
+      "searchKeywords": ["cbc", "cpc", "complete blood count", "blood count"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "hemoglobin",
+      "name": "Hemoglobin",
+      "shortName": "Hb",
+      "category": "Hematology",
+      "sampleType": "Blood",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "unit": "g/dL",
+      "searchKeywords": ["hemoglobin", "hb"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "wbc",
+      "name": "White Blood Cell Count",
+      "shortName": "WBC",
+      "category": "Hematology",
+      "sampleType": "Blood",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "unit": "x10^3/uL",
+      "searchKeywords": ["wbc", "white blood cells", "white cell count"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "platelets",
+      "name": "Platelet Count",
+      "shortName": "PLT",
+      "category": "Hematology",
+      "sampleType": "Blood",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "unit": "x10^3/uL",
+      "searchKeywords": ["platelets", "plt", "platelet count"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "fasting_blood_glucose",
+      "name": "Fasting Blood Glucose",
+      "shortName": "FBG",
+      "category": "Metabolic",
+      "sampleType": "Blood",
+      "fastingRequired": true,
+      "fastingDurationHours": 8,
+      "unit": "mg/dL",
+      "searchKeywords": ["fbg", "fasting glucose", "blood sugar", "glucose"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "hba1c",
+      "name": "HbA1c",
+      "shortName": "HbA1c",
+      "category": "Metabolic",
+      "sampleType": "Blood",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "unit": "%",
+      "searchKeywords": ["hba1c", "a1c", "glycated hemoglobin"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "total_cholesterol",
+      "name": "Total Cholesterol",
+      "shortName": "TC",
+      "category": "Lipid",
+      "sampleType": "Blood",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "unit": "mg/dL",
+      "searchKeywords": ["total cholesterol", "cholesterol", "tc"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "ldl",
+      "name": "Low-Density Lipoprotein",
+      "shortName": "LDL",
+      "category": "Lipid",
+      "sampleType": "Blood",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "unit": "mg/dL",
+      "searchKeywords": ["ldl", "bad cholesterol"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "hdl",
+      "name": "High-Density Lipoprotein",
+      "shortName": "HDL",
+      "category": "Lipid",
+      "sampleType": "Blood",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "unit": "mg/dL",
+      "searchKeywords": ["hdl", "good cholesterol"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    },
+    {
+      "id": "triglycerides",
+      "name": "Triglycerides",
+      "shortName": "TG",
+      "category": "Lipid",
+      "sampleType": "Blood",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "unit": "mg/dL",
+      "searchKeywords": ["triglycerides", "tg"],
+      "active": true,
+      "disclaimer": "Reference information only. Not a diagnosis."
+    }
+  ],
+  "reference_ranges": [
+    {
+      "id": "cbc_adult_general",
+      "testId": "cbc",
+      "audience": "adult_general",
+      "low": null,
+      "high": null,
+      "normalText": "CBC is interpreted using multiple components such as hemoglobin, WBC, and platelets.",
+      "unit": "panel"
+    },
+    {
+      "id": "hemoglobin_adult_general",
+      "testId": "hemoglobin",
+      "audience": "adult_general",
+      "low": 12.0,
+      "high": 17.5,
+      "normalText": "12.0 to 17.5",
+      "unit": "g/dL"
+    },
+    {
+      "id": "wbc_adult_general",
+      "testId": "wbc",
+      "audience": "adult_general",
+      "low": 4.0,
+      "high": 11.0,
+      "normalText": "4.0 to 11.0",
+      "unit": "x10^3/uL"
+    },
+    {
+      "id": "platelets_adult_general",
+      "testId": "platelets",
+      "audience": "adult_general",
+      "low": 150,
+      "high": 450,
+      "normalText": "150 to 450",
+      "unit": "x10^3/uL"
+    },
+    {
+      "id": "fasting_blood_glucose_adult_general",
+      "testId": "fasting_blood_glucose",
+      "audience": "adult_general",
+      "low": 70,
+      "high": 99,
+      "normalText": "70 to 99",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "hba1c_adult_general",
+      "testId": "hba1c",
+      "audience": "adult_general",
+      "low": 4.0,
+      "high": 5.6,
+      "normalText": "4.0 to 5.6",
+      "unit": "%"
+    },
+    {
+      "id": "total_cholesterol_adult_general",
+      "testId": "total_cholesterol",
+      "audience": "adult_general",
+      "low": 0,
+      "high": 199,
+      "normalText": "Below 200",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "ldl_adult_general",
+      "testId": "ldl",
+      "audience": "adult_general",
+      "low": 0,
+      "high": 99,
+      "normalText": "Below 100",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "hdl_adult_general",
+      "testId": "hdl",
+      "audience": "adult_general",
+      "low": 40,
+      "high": 100,
+      "normalText": "40 or above",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "triglycerides_adult_general",
+      "testId": "triglycerides",
+      "audience": "adult_general",
+      "low": 0,
+      "high": 149,
+      "normalText": "Below 150",
+      "unit": "mg/dL"
+    }
+  ],
+  "critical_thresholds": [
+    {
+      "id": "cbc_critical",
+      "testId": "cbc",
+      "criticalLow": null,
+      "criticalHigh": null,
+      "alertMessage": "CBC requires review of individual components for critical alerts.",
+      "unit": "panel"
+    },
+    {
+      "id": "hemoglobin_critical",
+      "testId": "hemoglobin",
+      "criticalLow": 7.0,
+      "criticalHigh": 20.0,
+      "alertMessage": "This hemoglobin value may need urgent clinical review.",
+      "unit": "g/dL"
+    },
+    {
+      "id": "wbc_critical",
+      "testId": "wbc",
+      "criticalLow": 2.0,
+      "criticalHigh": 30.0,
+      "alertMessage": "This white blood cell count may need urgent clinical review.",
+      "unit": "x10^3/uL"
+    },
+    {
+      "id": "platelets_critical",
+      "testId": "platelets",
+      "criticalLow": 50,
+      "criticalHigh": 1000,
+      "alertMessage": "This platelet count may need urgent clinical review.",
+      "unit": "x10^3/uL"
+    },
+    {
+      "id": "fasting_blood_glucose_critical",
+      "testId": "fasting_blood_glucose",
+      "criticalLow": 54,
+      "criticalHigh": 300,
+      "alertMessage": "This fasting glucose value may need urgent clinical review.",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "hba1c_critical",
+      "testId": "hba1c",
+      "criticalLow": null,
+      "criticalHigh": 10.0,
+      "alertMessage": "A very high HbA1c may need prompt medical follow-up.",
+      "unit": "%"
+    },
+    {
+      "id": "total_cholesterol_critical",
+      "testId": "total_cholesterol",
+      "criticalLow": null,
+      "criticalHigh": 300,
+      "alertMessage": "This cholesterol level may need prompt clinical follow-up.",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "ldl_critical",
+      "testId": "ldl",
+      "criticalLow": null,
+      "criticalHigh": 190,
+      "alertMessage": "This LDL level may need prompt clinical follow-up.",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "hdl_critical",
+      "testId": "hdl",
+      "criticalLow": 20,
+      "criticalHigh": null,
+      "alertMessage": "A very low HDL level may need prompt clinical follow-up.",
+      "unit": "mg/dL"
+    },
+    {
+      "id": "triglycerides_critical",
+      "testId": "triglycerides",
+      "criticalLow": null,
+      "criticalHigh": 500,
+      "alertMessage": "This triglyceride level may need prompt clinical follow-up.",
+      "unit": "mg/dL"
+    }
+  ],
+  "pre_test_instructions": [
+    {
+      "id": "cbc_instructions",
+      "testId": "cbc",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "sampleType": "Blood",
+      "instructions": [
+        "Drink water as usual unless your care team told you otherwise.",
+        "Try to avoid strenuous exercise right before the blood draw."
+      ]
+    },
+    {
+      "id": "hemoglobin_instructions",
+      "testId": "hemoglobin",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "sampleType": "Blood",
+      "instructions": [
+        "Drink water as usual unless your care team told you otherwise.",
+        "If this test is part of a larger panel, follow the instructions for the full panel."
+      ]
+    },
+    {
+      "id": "wbc_instructions",
+      "testId": "wbc",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "sampleType": "Blood",
+      "instructions": [
+        "Avoid heavy exercise shortly before the test if possible.",
+        "Tell the lab if you are feeling unwell or have a fever."
+      ]
+    },
+    {
+      "id": "platelets_instructions",
+      "testId": "platelets",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "sampleType": "Blood",
+      "instructions": [
+        "Drink water unless told otherwise.",
+        "Inform the lab about recent bleeding, surgery, or bruising."
+      ]
+    },
+    {
+      "id": "fasting_blood_glucose_instructions",
+      "testId": "fasting_blood_glucose",
+      "fastingRequired": true,
+      "fastingDurationHours": 8,
+      "sampleType": "Blood",
+      "instructions": [
+        "Do not eat or drink calories for at least 8 hours before the test.",
+        "Water is usually allowed.",
+        "Ask your clinician about diabetes medicines before the test."
+      ]
+    },
+    {
+      "id": "hba1c_instructions",
+      "testId": "hba1c",
+      "fastingRequired": false,
+      "fastingDurationHours": 0,
+      "sampleType": "Blood",
+      "instructions": [
+        "Fasting is usually not required.",
+        "Bring your recent glucose log if your care team asked for it."
+      ]
+    },
+    {
+      "id": "total_cholesterol_instructions",
+      "testId": "total_cholesterol",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "sampleType": "Blood",
+      "instructions": [
+        "Follow fasting instructions for 9 hours unless your care team says otherwise.",
+        "Water is usually allowed."
+      ]
+    },
+    {
+      "id": "ldl_instructions",
+      "testId": "ldl",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "sampleType": "Blood",
+      "instructions": [
+        "Do not eat for 9 hours before the test unless told otherwise.",
+        "Water is usually allowed."
+      ]
+    },
+    {
+      "id": "hdl_instructions",
+      "testId": "hdl",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "sampleType": "Blood",
+      "instructions": [
+        "Follow fasting instructions if this test is part of a lipid panel.",
+        "Avoid alcohol the day before if your clinician advises."
+      ]
+    },
+    {
+      "id": "triglycerides_instructions",
+      "testId": "triglycerides",
+      "fastingRequired": true,
+      "fastingDurationHours": 9,
+      "sampleType": "Blood",
+      "instructions": [
+        "Do not eat for 9 hours before the test unless your care team says otherwise.",
+        "Water is usually allowed."
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "id": "cbc_restrictions",
+      "testId": "cbc",
+      "foodRestrictions": [],
+      "medicationRestrictions": [
+        "Do not stop prescription medicines unless your clinician tells you to."
+      ],
+      "otherRestrictions": [
+        "Avoid very intense exercise right before testing if possible."
+      ]
+    },
+    {
+      "id": "hemoglobin_restrictions",
+      "testId": "hemoglobin",
+      "foodRestrictions": [],
+      "medicationRestrictions": [
+        "Tell the lab about iron supplements or anemia treatment."
+      ],
+      "otherRestrictions": []
+    },
+    {
+      "id": "wbc_restrictions",
+      "testId": "wbc",
+      "foodRestrictions": [],
+      "medicationRestrictions": [
+        "Tell the lab about steroids or medicines that affect immunity."
+      ],
+      "otherRestrictions": [
+        "Avoid heavy exercise right before the test if possible."
+      ]
+    },
+    {
+      "id": "platelets_restrictions",
+      "testId": "platelets",
+      "foodRestrictions": [],
+      "medicationRestrictions": [
+        "Tell the lab about blood thinners or antiplatelet medicines."
+      ],
+      "otherRestrictions": []
+    },
+    {
+      "id": "fasting_blood_glucose_restrictions",
+      "testId": "fasting_blood_glucose",
+      "foodRestrictions": [
+        "No food or caloric drinks during the fasting window."
+      ],
+      "medicationRestrictions": [
+        "Ask your clinician how to manage diabetes medicines before the test."
+      ],
+      "otherRestrictions": [
+        "Avoid smoking right before the blood draw if possible."
+      ]
+    },
+    {
+      "id": "hba1c_restrictions",
+      "testId": "hba1c",
+      "foodRestrictions": [],
+      "medicationRestrictions": [
+        "Tell your clinician if you recently had a blood transfusion."
+      ],
+      "otherRestrictions": []
+    },
+    {
+      "id": "total_cholesterol_restrictions",
+      "testId": "total_cholesterol",
+      "foodRestrictions": [
+        "No food during the fasting window if fasting was requested."
+      ],
+      "medicationRestrictions": [
+        "Tell your clinician about cholesterol-lowering medicines."
+      ],
+      "otherRestrictions": [
+        "Avoid alcohol the day before if your clinician advised you to."
+      ]
+    },
+    {
+      "id": "ldl_restrictions",
+      "testId": "ldl",
+      "foodRestrictions": [
+        "No food during the fasting window if fasting was requested."
+      ],
+      "medicationRestrictions": [
+        "Tell your clinician about statins or other lipid medicines."
+      ],
+      "otherRestrictions": []
+    },
+    {
+      "id": "hdl_restrictions",
+      "testId": "hdl",
+      "foodRestrictions": [
+        "No food during the fasting window if fasting was requested."
+      ],
+      "medicationRestrictions": [
+        "Tell your clinician about lipid-lowering treatment."
+      ],
+      "otherRestrictions": []
+    },
+    {
+      "id": "triglycerides_restrictions",
+      "testId": "triglycerides",
+      "foodRestrictions": [
+        "No food during the fasting window.",
+        "Avoid alcohol before testing if your clinician advised you to."
+      ],
+      "medicationRestrictions": [
+        "Tell your clinician about medicines that may affect lipid levels."
+      ],
+      "otherRestrictions": []
+    }
+  ],
+  "simple_explanations": [
+    {
+      "id": "cbc_simple_explanations",
+      "testId": "cbc",
+      "lowExplanation": "Some CBC components being low can reflect reduced blood cell levels and may need follow-up review.",
+      "highExplanation": "Some CBC components being high can reflect increased blood cell activity and may need follow-up review.",
+      "generalExplanation": "CBC is a group of blood measurements that helps describe several blood cell types.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "hemoglobin_simple_explanations",
+      "testId": "hemoglobin",
+      "lowExplanation": "Low hemoglobin can happen when the body has fewer red blood cells or less oxygen-carrying capacity than expected.",
+      "highExplanation": "High hemoglobin can happen when the body has more concentrated blood or increased red blood cell production.",
+      "generalExplanation": "Hemoglobin is the part of red blood cells that carries oxygen.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "wbc_simple_explanations",
+      "testId": "wbc",
+      "lowExplanation": "Low white blood cell counts can mean the body has fewer immune cells available than expected.",
+      "highExplanation": "High white blood cell counts can happen when the immune system is more active than usual.",
+      "generalExplanation": "White blood cells help the body respond to infection and inflammation.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "platelets_simple_explanations",
+      "testId": "platelets",
+      "lowExplanation": "Low platelets can mean the blood may not clot as efficiently as usual.",
+      "highExplanation": "High platelets can mean the body is producing more clotting cells than usual.",
+      "generalExplanation": "Platelets are blood cells that help with clotting.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "fasting_blood_glucose_simple_explanations",
+      "testId": "fasting_blood_glucose",
+      "lowExplanation": "Low fasting glucose means your blood sugar is below the usual fasting range.",
+      "highExplanation": "High fasting glucose means your blood sugar is above the usual fasting range.",
+      "generalExplanation": "This test measures blood sugar after a period without food.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "hba1c_simple_explanations",
+      "testId": "hba1c",
+      "lowExplanation": "A lower HbA1c generally reflects lower average blood sugar over recent months.",
+      "highExplanation": "A higher HbA1c generally reflects higher average blood sugar over recent months.",
+      "generalExplanation": "HbA1c estimates average blood sugar over about two to three months.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "total_cholesterol_simple_explanations",
+      "testId": "total_cholesterol",
+      "lowExplanation": "A lower total cholesterol value is generally below the usual upper limit.",
+      "highExplanation": "A higher total cholesterol value means the amount of cholesterol in the blood is above the usual target.",
+      "generalExplanation": "Total cholesterol summarizes the overall amount of cholesterol in the blood.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "ldl_simple_explanations",
+      "testId": "ldl",
+      "lowExplanation": "A lower LDL value is generally closer to recommended targets.",
+      "highExplanation": "A higher LDL value means the blood contains more low-density lipoprotein than recommended.",
+      "generalExplanation": "LDL is often called bad cholesterol because high levels are generally less favorable.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "hdl_simple_explanations",
+      "testId": "hdl",
+      "lowExplanation": "Low HDL means the protective cholesterol level is below the usual target.",
+      "highExplanation": "Higher HDL is often considered more favorable in general reference guidance.",
+      "generalExplanation": "HDL is often called good cholesterol.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    },
+    {
+      "id": "triglycerides_simple_explanations",
+      "testId": "triglycerides",
+      "lowExplanation": "Lower triglycerides are generally within or below the target range.",
+      "highExplanation": "High triglycerides mean the blood contains more circulating fats than expected.",
+      "generalExplanation": "Triglycerides are a type of fat carried in the bloodstream.",
+      "disclaimer": "Educational information only. Not a diagnosis."
+    }
+  ],
+  "lifestyle_recommendations": [
+    {
+      "id": "cbc_lifestyle",
+      "testId": "cbc",
+      "dietAdvice": [
+        "Aim for balanced meals with a mix of protein, vegetables, fruits, and whole grains."
+      ],
+      "physicalActivityAdvice": [
+        "Keep a regular level of activity that matches your overall health status."
+      ],
+      "generalLifestyleAdvice": [
+        "Follow up with a clinician if multiple blood count components are outside range."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "hemoglobin_lifestyle",
+      "testId": "hemoglobin",
+      "dietAdvice": [
+        "Include iron-rich foods such as lean meats, legumes, and leafy greens if appropriate for you.",
+        "Pair plant-based iron sources with vitamin C foods."
+      ],
+      "physicalActivityAdvice": [
+        "If you feel tired or short of breath, choose activity levels that feel safe and comfortable."
+      ],
+      "generalLifestyleAdvice": [
+        "Discuss persistent low or high values with a clinician."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "wbc_lifestyle",
+      "testId": "wbc",
+      "dietAdvice": [
+        "Focus on balanced nutrition and hydration."
+      ],
+      "physicalActivityAdvice": [
+        "Avoid overexertion if you are feeling unwell."
+      ],
+      "generalLifestyleAdvice": [
+        "Monitor for symptoms and follow up with a clinician if values remain abnormal."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "platelets_lifestyle",
+      "testId": "platelets",
+      "dietAdvice": [
+        "Maintain balanced nutrition and hydration."
+      ],
+      "physicalActivityAdvice": [
+        "If platelet count is low, avoid high-injury-risk activities until you speak with a clinician."
+      ],
+      "generalLifestyleAdvice": [
+        "Follow clinical advice if bruising or bleeding is present."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "fasting_blood_glucose_lifestyle",
+      "testId": "fasting_blood_glucose",
+      "dietAdvice": [
+        "Reduce added sugars and refined carbohydrates.",
+        "Choose fiber-rich foods and balanced meals."
+      ],
+      "physicalActivityAdvice": [
+        "Aim for regular moderate activity most days of the week if appropriate for you."
+      ],
+      "generalLifestyleAdvice": [
+        "Track your readings and discuss consistent abnormal values with a clinician."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "hba1c_lifestyle",
+      "testId": "hba1c",
+      "dietAdvice": [
+        "Focus on consistent meal patterns and reduce excess sugar intake."
+      ],
+      "physicalActivityAdvice": [
+        "Regular movement can support healthy glucose management."
+      ],
+      "generalLifestyleAdvice": [
+        "Review long-term glucose habits with your care team if values stay elevated."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "total_cholesterol_lifestyle",
+      "testId": "total_cholesterol",
+      "dietAdvice": [
+        "Choose more vegetables, fruits, legumes, oats, and unsaturated fats.",
+        "Limit foods high in saturated and trans fats."
+      ],
+      "physicalActivityAdvice": [
+        "Aim for regular aerobic activity if appropriate for your health."
+      ],
+      "generalLifestyleAdvice": [
+        "Discuss ongoing high results with a clinician."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "ldl_lifestyle",
+      "testId": "ldl",
+      "dietAdvice": [
+        "Limit saturated fats and choose more fiber-rich foods."
+      ],
+      "physicalActivityAdvice": [
+        "Regular activity can support healthier lipid levels."
+      ],
+      "generalLifestyleAdvice": [
+        "Follow up with your clinician if LDL remains elevated."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "hdl_lifestyle",
+      "testId": "hdl",
+      "dietAdvice": [
+        "Choose healthy fats such as olive oil, nuts, seeds, and fish if appropriate."
+      ],
+      "physicalActivityAdvice": [
+        "Regular exercise may help support HDL levels."
+      ],
+      "generalLifestyleAdvice": [
+        "Avoid smoking if applicable and discuss risk factors with a clinician."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    },
+    {
+      "id": "triglycerides_lifestyle",
+      "testId": "triglycerides",
+      "dietAdvice": [
+        "Reduce sugary drinks, excess sweets, and excess alcohol.",
+        "Choose balanced meals and healthier fat sources."
+      ],
+      "physicalActivityAdvice": [
+        "Regular activity can support healthier triglyceride levels."
+      ],
+      "generalLifestyleAdvice": [
+        "Review persistent elevations with a clinician."
+      ],
+      "disclaimer": "General wellness guidance only. Not a diagnosis or personal treatment plan."
+    }
+  ]
+}
